@@ -37,3 +37,18 @@ const follow = () => {
 addEventListener('scroll', follow, { passive: true });
 addEventListener('resize', follow);
 follow();
+
+// Navigation interne sans ajouter #section à l'adresse.
+const cleanUrl = () => history.replaceState(null, '', location.pathname + location.search);
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    const target = document.querySelector(link.hash);
+    if (link.hash === '#top') scrollTo(0, 0);
+    else target.scrollIntoView();
+    target.tabIndex = -1;
+    target.focus({ preventScroll: true });
+  });
+});
+addEventListener('load', () => { if (location.hash) cleanUrl(); });

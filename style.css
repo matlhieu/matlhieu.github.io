@@ -128,3 +128,36 @@ html.instant{scroll-behavior:auto}
 .games{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.games{grid-template-columns:minmax(0,1fr)}.chart text{font-size:19px}.stack .sm{font-size:16.5px}}
+
+/* Animations au survol : seulement avec une souris, et jamais si l'utilisateur les a réduites */
+.see{display:inline-block}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.see{transition:translate .25s}.folder:hover .see{translate:6px 0}
+.stack g,.die,.key,.n circle{transform-box:fill-box;transform-origin:center}
+
+/* HVS : les dossiers se soulèvent, les données circulent, le PIN se tape */
+.teal:hover .stack>g:nth-of-type(-n+6){animation:hop 2.4s ease-in-out infinite}
+.teal:hover .stack>g:nth-of-type(2){animation-delay:.12s}.teal:hover .stack>g:nth-of-type(3){animation-delay:.24s}
+.teal:hover .stack>g:nth-of-type(4){animation-delay:.36s}.teal:hover .stack>g:nth-of-type(5){animation-delay:.48s}.teal:hover .stack>g:nth-of-type(6){animation-delay:.6s}
+.teal:hover .flow{animation:flow .7s linear infinite}
+.teal:hover .pin{animation:pin 2.4s steps(1) infinite}
+@keyframes hop{0%,30%,100%{translate:0 0}14%{translate:0 -10px}}
+@keyframes flow{to{stroke-dashoffset:-13}}
+@keyframes pin{0%{stroke-dasharray:0 200}12%{stroke-dasharray:1 200}24%{stroke-dasharray:1 15 1 200}36%{stroke-dasharray:1 15 1 15 1 200}48%,100%{stroke-dasharray:none}}
+
+/* DeepDive : l'image plonge */
+.shot{transition:object-position 2.2s cubic-bezier(.3,0,.2,1)}.blue:hover .shot{object-position:50% 100%}
+
+/* CySpark : le courant arrive, puis l'arbre s'allume niveau par niveau */
+.yellow:hover .wire:not(.t){stroke-dasharray:14 9;animation:current .6s linear infinite}
+.yellow:hover .n circle{animation:light 2.4s ease-in-out infinite}
+.yellow:hover .n circle:nth-child(n+2){animation-delay:.3s}.yellow:hover .n circle:nth-child(n+4){animation-delay:.6s}
+@keyframes current{to{stroke-dashoffset:-23}}
+@keyframes light{0%,45%,100%{scale:1}18%{scale:1.22;fill:#d8402f}}
+
+/* Cy Aleatorium : le joueur va chercher la clé, le dé roule */
+.red:hover .player{animation:walk 3s ease-in-out infinite}.red:hover .die{animation:roll 3s cubic-bezier(.3,.8,.3,1) infinite}.red:hover .key{animation:key 3s ease-in-out infinite}
+@keyframes walk{0%,6%{translate:0 0}46%{translate:176px 0}60%,88%{translate:176px 34px}100%{translate:0 0}}
+@keyframes roll{0%{rotate:0deg}40%,100%{rotate:360deg}}
+@keyframes key{0%,56%,84%,100%{rotate:0deg;scale:1}64%{rotate:-14deg;scale:1.15}74%{rotate:12deg;scale:1.15}}
+}

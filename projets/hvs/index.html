@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Plateforme HVS · Mathieu Nguyen</title>
+<meta name="description" content="Une plateforme de partage de documents, développée de bout en bout pendant mon stage d'été.">
+<link rel="canonical" href="https://matlhieu.github.io/projets/hvs/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="matlhieu.github.io">
+<meta property="og:title" content="Plateforme HVS · Mathieu Nguyen">
+<meta property="og:description" content="Une plateforme de partage de documents, développée de bout en bout pendant mon stage d'été.">
+<meta property="og:url" content="https://matlhieu.github.io/projets/hvs/">
+<meta property="og:image" content="https://matlhieu.github.io/images/apercu.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12857b">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../font.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css?v=3">
+<script src="../../theme.js?v=3"></script>
+<script src="../../main.js?v=3" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<div class="bar">
+  <a class="brand" href="../../"><img src="../../favicon.svg" alt="" width="34" height="34">Mathieu Nguyen</a>
+  <nav class="route" aria-label="Projets">
+    <span class="packet" aria-hidden="true"></span>
+    <a href="../hvs/" aria-current="page">HVS</a>
+    <a href="../deepdive/">DeepDive</a>
+    <a href="../cyspark/">CySpark</a>
+    <a href="../cy-aleatorium/">Aleatorium</a>
+  </nav>
+  <div class="links">
+    <a class="icon" href="https://www.linkedin.com/in/mathieu-mt-nguyen/" aria-label="LinkedIn (nouvel onglet)" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 5.6h2.9V14H1.5zM2.95 1.5a1.65 1.65 0 1 1 0 3.3 1.65 1.65 0 0 1 0-3.3M6.2 5.6H9v1.2c.5-.85 1.45-1.4 2.65-1.4C14 5.4 14.6 7 14.6 9.2V14h-2.9V9.7c0-1.1-.25-1.95-1.3-1.95-1.05 0-1.3.8-1.3 1.9V14H6.2z"/></svg></a>
+    <a class="icon" href="https://github.com/matlhieu" aria-label="GitHub (nouvel onglet)" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+    <button id="theme" class="icon" type="button" hidden>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg>
+    </button>
+  </div>
+</div>
+
+<main class="detail" id="contenu">
+  <a class="back" href="../../#projets"><span aria-hidden="true">←</span> Tous les projets</a>
+  <h1>Plateforme HVS</h1>
+  <p class="lead">Une plateforme de partage de documents, développée de bout en bout pendant mon stage d'été.</p>
+
+  <div class="folder teal">
+    <p class="tab">2026 · Stage full stack</p>
+    <div class="body"><svg class="stack" viewBox="0 0 640 520" role="img" aria-label="Schéma de la plateforme HVS : une interface avec des dossiers, dont un à code PIN, reliée à Next.js, à Supabase pour les données et fichiers, et à Resend pour les e-mails">
+            <rect class="win" x="20" y="20" width="600" height="300" rx="18"/><path class="top" d="M20 72V38q0-18 18-18h564q18 0 18 18v34z"/><path class="dot" d="M48 46h.1M72 46h.1M96 46h.1"/><rect class="url" x="130" y="34" width="300" height="24" rx="12"/>
+            <path class="side" d="M52 112h86M52 144h64M52 176h76M52 208h54"/>
+            <g transform="translate(186 102)"><path class="b" d="M0 12q0-10 10-10h34l12 13h54q10 0 10 10v52q0 10-10 10H10q-10 0-10-10z"/><path class="c" d="M0 32h120v45q0 10-10 10H10q-10 0-10-10z"/><path class="l" d="M20 52h56M20 66h36"/></g><g transform="translate(326 102)"><path class="b" d="M0 12q0-10 10-10h34l12 13h54q10 0 10 10v52q0 10-10 10H10q-10 0-10-10z"/><path class="c" d="M0 32h120v45q0 10-10 10H10q-10 0-10-10z"/><path class="pin" d="M36 60h.1M52 60h.1M68 60h.1M84 60h.1"/></g><g transform="translate(466 102)"><path class="b" d="M0 12q0-10 10-10h34l12 13h54q10 0 10 10v52q0 10-10 10H10q-10 0-10-10z"/><path class="c" d="M0 32h120v45q0 10-10 10H10q-10 0-10-10z"/><path class="l" d="M20 52h56M20 66h36"/></g><g transform="translate(186 208)"><path class="b" d="M0 12q0-10 10-10h34l12 13h54q10 0 10 10v52q0 10-10 10H10q-10 0-10-10z"/><path class="c" d="M0 32h120v45q0 10-10 10H10q-10 0-10-10z"/><path class="pin" d="M36 60h.1M52 60h.1M68 60h.1M84 60h.1"/></g><g transform="translate(326 208)"><path class="b" d="M0 12q0-10 10-10h34l12 13h54q10 0 10 10v52q0 10-10 10H10q-10 0-10-10z"/><path class="c" d="M0 32h120v45q0 10-10 10H10q-10 0-10-10z"/><path class="l" d="M20 52h56M20 66h36"/></g><g transform="translate(466 208)"><path class="b" d="M0 12q0-10 10-10h34l12 13h54q10 0 10 10v52q0 10-10 10H10q-10 0-10-10z"/><path class="c" d="M0 32h120v45q0 10-10 10H10q-10 0-10-10z"/><path class="l" d="M20 52h56M20 66h36"/></g>
+            <path class="flow" d="M112 326v66M320 326v66M528 326v66"/>
+            <g transform="translate(20 398)"><rect class="d" width="184" height="100" rx="16"/><g class="ic" transform="translate(20 20)"><path d="M8 2l-8 9 8 9M22 2l8 9-8 9"/></g><text x="20" y="66">Next.js</text><text class="sm" x="20" y="86">Interface et serveur</text></g><g transform="translate(228 398)"><rect class="d" width="184" height="100" rx="16"/><g class="ic" transform="translate(20 20)"><ellipse cx="14" cy="4" rx="13" ry="4"/><path d="M1 4v14q0 4 13 4t13-4V4M1 11q0 4 13 4t13-4"/></g><text x="20" y="66">Supabase</text><text class="sm" x="20" y="86">Données et fichiers</text></g><g transform="translate(436 398)"><rect class="d" width="184" height="100" rx="16"/><g class="ic" transform="translate(20 20)"><rect x="0" y="1" width="30" height="21" rx="4"/><path d="M2 4l13 10L28 4"/></g><text x="20" y="66">Resend</text><text class="sm" x="20" y="86">E-mails</text></g>
+          </svg></div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <p class="intro-text">HVS avait besoin d'un endroit en ligne pour ranger et partager ses documents, avec certains dossiers réservés aux personnes qui ont un code PIN.</p>
+      <h2>Ce qu'il y a dedans</h2>
+      <ul class="feat">
+          <li><strong>Deux espaces</strong> : Gestion et Assistanat, chacun organisé en sous-dossiers.</li>
+          <li><strong>Une console d'administration</strong> : ajout et suppression de documents, création et renommage de dossiers, choix des codes PIN.</li>
+          <li><strong>Un formulaire de contact</strong> : qui envoie le message par e-mail.</li>
+          <li><strong>Un thème clair et sombre</strong> : et un affichage adapté au mobile.</li>
+      </ul>
+    </div>
+    <aside aria-label="Fiche du projet">
+      <dl class="meta"><div><dt>Rôle</dt><dd>Développement full stack de l'ensemble</dd></div><div><dt>Cadre</dt><dd>Stage, été 2026</dd></div><div><dt>Technologies</dt><dd>Next.js, React, TypeScript, Tailwind CSS, Supabase, Resend, Vercel</dd></div></dl>
+      <a class="btn" href="https://github.com/matlhieu/HVS-website" target="_blank" rel="noopener">Voir le code<span class="vh"> sur GitHub (nouvel onglet)</span></a>
+    </aside>
+  </div>
+
+  <section class="extra">
+      <h2>Le trajet d'un document</h2><ol class="steps"><li><h3>L'administrateur se connecte</h3><p>La connexion passe par l'authentification de Supabase.</p></li><li><h3>Il dépose un fichier</h3><p>Le fichier part dans le stockage Supabase, et sa fiche dans la base de données.</p></li><li><h3>Il choisit le dossier</h3><p>Il peut lui donner un code PIN, le renommer ou le supprimer.</p></li><li><h3>Le visiteur consulte</h3><p>Il ouvre l'espace, choisit un dossier et entre le code si le dossier en demande un.</p></li></ol>
+  </section>
+
+  <a class="next" href="../deepdive/"><span>Projet suivant</span><strong>DeepDive <span aria-hidden="true">→</span></strong></a>
+</main>
+
+<footer><div class="wrap"><p>Mathieu Nguyen · Site statique, sans cookie ni traceur.</p></div></footer>
+</body>
+</html>

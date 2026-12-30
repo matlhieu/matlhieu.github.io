@@ -53,9 +53,9 @@ a.btn:hover{background:var(--chip)}a.btn.main{gap:14px;padding:6px 6px 6px 24px;
 
 #projets{padding-block:clamp(48px,7vw,96px)}
 .sub{color:var(--soft);margin-top:10px}
-.folders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin-top:36px}
+.folders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin-top:36px}
 .folder{--c:#0c6b66;--on:#fff;display:flex;flex-direction:column}
-.blue{--c:#1f5fbf}.yellow{--c:#ffc933;--on:#171926}.red{--c:#b3322c}
+.blue{--c:#1f5fbf}.yellow{--c:#ffc933;--on:#171926}.red{--c:#b3322c}.pink{--c:#f4a9c0;--on:#2a1420}
 .tab{align-self:flex-start;background:var(--c);color:var(--on);font-weight:650;font-size:15px;padding:9px 20px 7px;border-radius:14px 14px 0 0;position:relative}
 .tab::after{content:"";position:absolute;left:100%;bottom:0;width:16px;height:16px;background:radial-gradient(circle at 100% 0,#0000 15.5px,var(--c) 16px)}
 .body{flex:1;display:flex;flex-direction:column;background:var(--c);border-radius:0 22px 22px 22px;padding:12px}
@@ -160,4 +160,20 @@ html.instant{scroll-behavior:auto}
 @keyframes walk{0%,6%{translate:0 0}46%{translate:176px 0}60%,88%{translate:176px 34px}100%{translate:0 0}}
 @keyframes roll{0%{rotate:0deg}40%,100%{rotate:360deg}}
 @keyframes key{0%,56%,84%,100%{rotate:0deg;scale:1}64%{rotate:-14deg;scale:1.15}74%{rotate:12deg;scale:1.15}}
+
+/* Gros Pépin : la pluie tombe, le parapluie tient bon */
+.brolly{transform-box:view-box;transform-origin:260px 198px}
+.pink:hover .rain path{animation:rain .7s linear infinite}
+.pink:hover .brolly{animation:gust 2.6s ease-in-out infinite}
+@keyframes rain{0%{translate:9px -26px;opacity:0}35%,65%{opacity:1}100%{translate:-9px 26px;opacity:0}}
+@keyframes gust{0%,100%{rotate:0deg}30%{rotate:-4deg}65%{rotate:3deg}}
 }
+
+/* Dessin de Gros Pépin */
+.rain{stroke:#8c3558;stroke-width:6;fill:none}.stick{fill:none;stroke:#2a1420;stroke-width:8}.dome{fill:#a3204f;stroke:#2a1420;stroke-width:6}.rib{fill:none;stroke:#2a1420;stroke-width:4;opacity:.55}
+.wall{fill:#fff;stroke:#2a1420;stroke-width:5}.roof{fill:#fff;stroke:#2a1420;stroke-width:7}.hole{fill:#ffc933;stroke:#2a1420;stroke-width:4}
+.cab{fill:#fff;stroke:#2a1420;stroke-width:5}.hull{fill:#1f8f86;stroke:#2a1420;stroke-width:5}.car circle{fill:#2a1420}
+
+/* Bandeau à cinq projets */
+.route.five{grid-template-columns:.75fr 1.15fr 1.1fr 1fr 1.2fr}.route.five::before{left:7.2%;right:11.5%}
+@media(max-width:380px){.route.five a{font-size:12px;letter-spacing:-.01em}}
